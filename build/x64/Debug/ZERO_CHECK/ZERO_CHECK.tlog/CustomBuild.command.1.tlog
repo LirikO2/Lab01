@@ -1,0 +1,10 @@
+^C:\DEV\LAB2\BIN\CMAKEFILES\B73B0C57933B37E779C5325FC63E59F7\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/dev/lab2 -BC:/dev/lab2/bin --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/dev/lab2/bin/gtest_program.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
